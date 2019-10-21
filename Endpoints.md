@@ -8,7 +8,7 @@ Todas las rutas retornan lo mismo:
     datos: int, string, array, object etc.<br>
 }
 
-Si el error es true significa que hubo un error y se procederá a mostrar el mensaje. De lo contrario todo salio bien y se retornara un mensaje de éxito y los datos en caso de ser requeridos.
+Si el error es true significa que hubo un error y se procederá a mostrar el mensaje, de lo contrario todo salio bien y se retornara un mensaje de éxito y los datos en caso de ser requeridos.
 
 ----------------------------------------------------------------------------------
 
@@ -23,6 +23,16 @@ Acceder aquí permite validar la información del logeo de un usuario para saber
     correo:<br> 
     contrasena:<br> 
 }<br>
+
+----------------------------------------------------------------------------------
+
+**Metodo:** GET<br>
+**Ruta:** /empleados
+
+**Descripción:**
+Acceder aquí permite conseguir todos los empleados que hay en la base de datos. (Retorna todos los empleados en el campo datos del JSON de retorno)
+
+
 
 
 
