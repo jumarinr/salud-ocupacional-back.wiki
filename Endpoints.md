@@ -34,6 +34,32 @@ Acceder aquí permite validar la información del logeo de un usuario para saber
 **Descripción:**
 Acceder aquí permite conseguir todos los empleados que hay en la base de datos. (Retorna todos los empleados en el campo datos del JSON de retorno)
 
+----------------------------------------------------------------------------------
+
+**Metodo:** POST<br>
+**Ruta:** /empleados
+
+**Descripción:**
+Acceder aquí permite almacenar un empleado en la base de datos de forma permanente.
+
+**Recibe:**<br>
+{<br>
+    tipoDocumento:,<br>
+    documento:,<br> 
+    correo:,<br> 
+    nombres:,<br>
+    apellidos:,<br> 
+    fechaNacimiento:,<br>
+    direccion:,<br> 
+    telefono:,<br>
+    celular:,<br> 
+    telefonoFamiliar:,<br>
+    nivelRiesgo:,<br>
+    tipoTrabajador,<br>
+    **OPCIONAL registradoPor,<br>
+    detallesVacunacion,<br>
+}<br>
+
 
 
 
