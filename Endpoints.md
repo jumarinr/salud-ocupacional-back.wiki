@@ -2,6 +2,8 @@
 
 Todas las rutas retornan lo mismo:
 
+### JSON DE RETORNO
+
 {<br>
     error: true o false<br>
     mensaje: string<br>
