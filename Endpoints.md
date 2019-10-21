@@ -27,7 +27,8 @@ Acceder aquí permite validar la información del logeo de un usuario para saber
 }<br>
 
 ----------------------------------------------------------------------------------
-
+# EMPLEADOS
+----------------------------------------------------------------------------------
 **Metodo:** GET<br>
 **Ruta:** /empleados
 
@@ -61,7 +62,8 @@ Acceder aquí permite almacenar un empleado en la base de datos de forma permane
 }<br>
 
 ----------------------------------------------------------------------------------
-
+# VACUNAS
+----------------------------------------------------------------------------------
 **Metodo:** GET<br>
 **Ruta:** /vacunas
 
