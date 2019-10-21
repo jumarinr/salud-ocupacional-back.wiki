@@ -60,6 +60,32 @@ Acceder aquí permite almacenar un empleado en la base de datos de forma permane
     detallesVacunacion,<br>
 }<br>
 
+----------------------------------------------------------------------------------
+
+**Metodo:** GET<br>
+**Ruta:** /vacunas
+
+**Descripción:**
+Acceder aquí permite conseguir todas las vacunas que hay en la base de datos. (Retorna todas las vacunas en el campo datos del JSON de retorno)
+
+----------------------------------------------------------------------------------
+
+**Metodo:** POST<br>
+**Ruta:** /vacunas
+
+**Descripción:**
+Acceder aquí permite almacenar una vacuna en la base de datos de forma permanente.
+
+**Recibe:**<br>
+{<br>
+    nombre:,<br>
+    descripcion:,<br> 
+    periodicidad:,<br>
+    cantidadAplicar:,<br>,
+    prestadorServicio,<br>
+}<br>
+----------------------------------------------------------------------------------
+
 
 
 
