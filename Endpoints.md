@@ -1,4 +1,4 @@
-## Api - Salud ocupacional
+# Api - Salud ocupacional
 
 Todas las rutas retornan lo mismo:
 
