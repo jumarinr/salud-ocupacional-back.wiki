@@ -62,6 +62,21 @@ Acceder aquí permite almacenar un empleado en la base de datos de forma permane
 }<br>
 
 ----------------------------------------------------------------------------------
+
+**Metodo:** POST<br>
+**Ruta:** /eliminarEmp
+
+**Descripción:**
+Acceder aquí permite eliminar un empleado en la base de datos de forma permanente.
+
+**Recibe:**<br>
+{<br>
+    identificacion:<br>
+}<br>
+
+----------------------------------------------------------------------------------
+
+
 # VACUNAS
 ----------------------------------------------------------------------------------
 **Metodo:** GET<br>
