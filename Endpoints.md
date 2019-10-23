@@ -63,16 +63,13 @@ Acceder aquí permite almacenar un empleado en la base de datos de forma permane
 
 ----------------------------------------------------------------------------------
 
-**Metodo:** POST<br>
-**Ruta:** /eliminarEmp
+**Metodo:** DELETE<br>
+**Ruta:** /:id
 
 **Descripción:**
 Acceder aquí permite eliminar un empleado en la base de datos de forma permanente.
 
-**Recibe:**<br>
-{<br>
-    identificacion:<br>
-}<br>
+**Recibe:** id del empleado
 
 ----------------------------------------------------------------------------------
 
