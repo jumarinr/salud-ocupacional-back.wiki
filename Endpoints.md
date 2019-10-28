@@ -37,6 +37,14 @@ Acceder aquí permite conseguir todos los empleados que hay en la base de datos.
 
 ----------------------------------------------------------------------------------
 
+**Metodo:** GET<br>
+**Ruta:** /empleados/:id
+
+**Descripción:**
+Acceder aquí permite obtener el empleado que tenga el id recibido en la base de datos
+
+----------------------------------------------------------------------------------
+
 **Metodo:** POST<br>
 **Ruta:** /empleados
 
@@ -57,7 +65,31 @@ Acceder aquí permite almacenar un empleado en la base de datos de forma permane
     telefonoFamiliar:,<br>
     nivelRiesgo:,<br>
     tipoTrabajador,<br>
-    **OPCIONAL registradoPor,<br>
+    detallesVacunacion,<br>
+}<br>
+
+----------------------------------------------------------------------------------
+
+**Metodo:** PUT<br>
+**Ruta:** /empleados/:id
+
+**Descripción:**
+Acceder aquí permite actualizar la informacion de un empleado que tenga la id enviada.
+
+**Recibe:**<br>
+{<br>
+    tipoDocumento:,<br>
+    documento:,<br> 
+    correo:,<br> 
+    nombres:,<br>
+    apellidos:,<br> 
+    fechaNacimiento:,<br>
+    direccion:,<br> 
+    telefono:,<br>
+    celular:,<br> 
+    telefonoFamiliar:,<br>
+    nivelRiesgo:,<br>
+    tipoTrabajador,<br>
     detallesVacunacion,<br>
 }<br>
 
