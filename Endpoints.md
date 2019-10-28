@@ -2,7 +2,7 @@
 
 Todas las rutas retornan lo mismo:
 
-**### JSON DE RETORNO** 
+### JSON DE RETORNO
 
 {<br>
     error: true o false<br>
@@ -11,6 +11,23 @@ Todas las rutas retornan lo mismo:
 }
 
 Si el error es true significa que hubo un error y se procederá a mostrar el mensaje, de lo contrario todo salio bien y se retornara un mensaje de éxito y los datos en caso de ser requeridos.
+
+### DATOS DE SESION
+
+Los datos de la sesion pueden ser accedidos a traves de los headers de respuesta mediante la clave "Session"
+
+**En caso de que la sesion exista:**
+
+{<br>
+    id: (Id generado por la base de datos)<br>
+    identificacion: (Identificacion dada por el empleado)<br>
+    nombres: (Nombres del empleado)<br>
+    areaTrabajo: (Area de trabajo del empleado)<br>
+}
+
+**Si la sesion no existe:**
+
+En este caso se devolvera un false.
 
 ----------------------------------------------------------------------------------
 
