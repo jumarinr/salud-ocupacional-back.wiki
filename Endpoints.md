@@ -13,11 +13,11 @@ Todas las rutas retornan lo mismo:
 
 Si el error es true significa que hubo un error y se procederá a mostrar el mensaje, de lo contrario todo salio bien y se retornara un mensaje de éxito y los datos en caso de ser requeridos.
 
-### DATOS DE SESION
+### DATOS DE SESIÓN
 
-Los datos de la sesion pueden ser accedidos a traves de los headers de respuesta mediante la clave "Session"
+Los datos de la sesión pueden ser accedidos a través de los headers de respuesta mediante la clave "Session"
 
-**En caso de que la sesion exista:**
+**En caso de que la sesión exista:**
 
 {<br>
     id: (Id generado por la base de datos)<br>
@@ -26,12 +26,12 @@ Los datos de la sesion pueden ser accedidos a traves de los headers de respuesta
     areaTrabajo: (Area de trabajo del empleado)<br>
 }
 
-**Si la sesion no existe:**
+**Si la sesión no existe:**
 
 En este caso se devolvera un false.
 
 ----------------------------------------------------------------------------------
-# LOGIN
+# LOGIN/CERRAR SESIÓN
 ----------------------------------------------------------------------------------
 **Metodo:** POST<br>
 **Ruta:** /login
@@ -44,6 +44,14 @@ Acceder aquí permite validar la información del logeo de un usuario para saber
     correo:<br> 
     contrasena:<br> 
 }<br>
+
+----------------------------------------------------------------------------------
+
+**Metodo:** DELETE<br>
+**Ruta:** /login
+
+**Descripción:**
+Acceder aquí cierra la sesión actual
 
 ----------------------------------------------------------------------------------
 # EMPLEADOS
