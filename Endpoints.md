@@ -31,7 +31,8 @@ Los datos de la sesion pueden ser accedidos a traves de los headers de respuesta
 En este caso se devolvera un false.
 
 ----------------------------------------------------------------------------------
-
+# LOGIN
+----------------------------------------------------------------------------------
 **Metodo:** POST<br>
 **Ruta:** /login
 
