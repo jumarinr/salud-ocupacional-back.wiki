@@ -2,7 +2,7 @@
 
 Todas las rutas retornan lo mismo:
 
-<span style="color:purple"> ### JSON DE RETORNO </span>
+<span style="color:purple"> JSON DE RETORNO </span>
 
 {<br>
     error: true o false<br>
