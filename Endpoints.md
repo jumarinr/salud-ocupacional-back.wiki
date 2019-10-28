@@ -1,8 +1,9 @@
 # Api - Salud ocupacional
 
-Todas las rutas retornan lo mismo:
 
 ### JSON DE RETORNO
+
+Todas las rutas retornan lo mismo:
 
 {<br>
     error: true o false<br>
