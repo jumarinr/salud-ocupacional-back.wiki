@@ -121,19 +121,19 @@ Acceder aquí permite actualizar la informacion de un empleado que tenga la id e
 }<br>
 
 **Observacion:**
-La ruta debe contener la id unica del empleado en la base de datos, es decir, la ruta debe quedar algo asi:
+La ruta debe contener la id unica del empleado en la base de datos que se desea actualizar, es decir, la ruta debe quedar algo asi:<br>
 /empleados/5df782fv1c6a8d4
 
 ----------------------------------------------------------------------------------
 
 **Metodo:** DELETE<br>
-**Ruta:** /:id
+**Ruta:** /empleados/:id
 
 **Descripción:**
 Acceder aquí permite eliminar un empleado en la base de datos de forma permanente.
 
 **Observacion:**
-La ruta debe contener la id unica del empleado en la base de datos, es decir, la ruta debe quedar algo asi:
+La ruta debe contener la id unica del empleado en la base de datos que se desea eliminar, es decir, la ruta debe quedar algo asi:<br>
 /empleados/5df782fv1c6a8d4
 
 ----------------------------------------------------------------------------------
