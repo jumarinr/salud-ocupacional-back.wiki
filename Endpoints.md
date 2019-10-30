@@ -122,7 +122,7 @@ Acceder aquí permite actualizar la informacion de un empleado que tenga la id e
 
 **Observacion:**
 La ruta debe contener la id unica del empleado en la base de datos que se desea actualizar, es decir, la ruta debe quedar algo asi:<br>
-/empleados/5df782fv1c6a8d4
+**/empleados/5df782fv1c6a8d4**
 
 ----------------------------------------------------------------------------------
 
@@ -134,7 +134,7 @@ Acceder aquí permite eliminar un empleado en la base de datos de forma permanen
 
 **Observacion:**
 La ruta debe contener la id unica del empleado en la base de datos que se desea eliminar, es decir, la ruta debe quedar algo asi:<br>
-/empleados/5df782fv1c6a8d4
+**/empleados/5df782fv1c6a8d4**
 
 ----------------------------------------------------------------------------------
 # VACUNAS
