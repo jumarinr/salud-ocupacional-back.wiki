@@ -6,8 +6,8 @@
 Todas las rutas retornan lo mismo:
 
 {<br>
-    error: true o false<br>
-    mensaje: string<br>
+    error: true o false,<br>
+    mensaje: strin,g<br>
     datos: int, string, array, object etc.<br>
 }
 
@@ -20,9 +20,9 @@ Los datos de la sesión pueden ser accedidos a través de los headers de respues
 **En caso de que la sesión exista:**
 
 {<br>
-    id: (Id generado por la base de datos)<br>
-    identificacion: (Identificacion dada por el empleado)<br>
-    nombres: (Nombres del empleado)<br>
+    id: (Id generado por la base de datos),<br>
+    identificacion: (Identificacion dada por el empleado),<br>
+    nombres: (Nombres del empleado),<br>
     areaTrabajo: (Area de trabajo del empleado)<br>
 }
 
@@ -41,8 +41,8 @@ Acceder aquí permite validar la información del logeo de un usuario para saber
 
 **Recibe:**<br>
 {<br>
-    correo:<br> 
-    contrasena:<br> 
+    correo:,<br> 
+    contrasena:,<br> 
 }<br>
 
 ----------------------------------------------------------------------------------
@@ -174,7 +174,7 @@ Acceder aquí permite almacenar una vacuna en la base de datos de forma permanen
     nombre:,<br>
     descripcion:,<br> 
     periodicidad:,<br>
-    cantidadAplicar:,<br>,
+    cantidadAplicar:,<br>
     prestadorServicio,<br>
 }<br>
 
