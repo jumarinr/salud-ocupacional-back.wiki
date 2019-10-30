@@ -30,7 +30,7 @@ Los datos de la sesión pueden ser accedidos a través de los headers de respues
 
 En este caso se devolvera un false.
 
-**IMPORTANTE:**
+**IMPORTANTE:**<br>
 Los datos de la sesion que se envian son un String, esto quiere decir que se usa un JSON.stringify() para convertir el objeto JSON en un String.
 Si se quiere tratar esta informacion como un objeto JSON convencional, es necesario realizar un JSON.parse() y se podre acceder mediante la clave a todos los valores de la sesion.
 
