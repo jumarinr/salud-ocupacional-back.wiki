@@ -120,6 +120,10 @@ Acceder aquí permite actualizar la informacion de un empleado que tenga la id e
     detallesVacunacion,<br>
 }<br>
 
+**Observacion:**
+La ruta debe contener la id unica del empleado en la base de datos, es decir, la ruta debe quedar algo asi:
+/empleados/5df782fv1c6a8d4
+
 ----------------------------------------------------------------------------------
 
 **Metodo:** DELETE<br>
@@ -128,11 +132,11 @@ Acceder aquí permite actualizar la informacion de un empleado que tenga la id e
 **Descripción:**
 Acceder aquí permite eliminar un empleado en la base de datos de forma permanente.
 
-**Recibe:** id del empleado
+**Observacion:**
+La ruta debe contener la id unica del empleado en la base de datos, es decir, la ruta debe quedar algo asi:
+/empleados/5df782fv1c6a8d4
 
 ----------------------------------------------------------------------------------
-
-
 # VACUNAS
 ----------------------------------------------------------------------------------
 **Metodo:** GET<br>
