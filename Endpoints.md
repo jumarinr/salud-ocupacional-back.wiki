@@ -35,6 +35,7 @@ Los datos de la sesion que se envian son un String, esto quiere decir que se usa
 Si se quiere tratar esta informacion como un objeto JSON convencional, es necesario realizar un JSON.parse() y se podre acceder mediante la clave a todos los valores de la sesion.
 
 En el caso en el que la sesion no exista, el false tambien sera tratado como un String, es decir, sera "false"
+
 ----------------------------------------------------------------------------------
 # LOGIN/CERRAR SESIÓN
 ----------------------------------------------------------------------------------
