@@ -147,6 +147,14 @@ Acceder aquí permite conseguir todas las vacunas que hay en la base de datos. (
 
 ----------------------------------------------------------------------------------
 
+**Metodo:** GET<br>
+**Ruta:** /vacunas/:id
+
+**Descripción:**
+Acceder aquí permite conseguir una unica vacuna que coincida con el id pasado mediante la url
+
+----------------------------------------------------------------------------------
+
 **Metodo:** POST<br>
 **Ruta:** /vacunas
 
