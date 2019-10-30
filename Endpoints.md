@@ -70,6 +70,10 @@ Acceder aquí permite conseguir todos los empleados que hay en la base de datos.
 **Descripción:**
 Acceder aquí permite obtener el empleado que tenga el id recibido en la base de datos
 
+**Observacion:**
+La ruta debe contener la id unica del empleado en la base de datos que se desea consultar, es decir, la ruta debe quedar algo asi:<br>
+**/empleados/5df782fv1c6a8d4**
+
 ----------------------------------------------------------------------------------
 
 **Metodo:** POST<br>
@@ -152,6 +156,10 @@ Acceder aquí permite conseguir todas las vacunas que hay en la base de datos. (
 
 **Descripción:**
 Acceder aquí permite conseguir una unica vacuna que coincida con el id pasado mediante la url
+
+**Observacion:**
+La ruta debe contener la id unica de la vacuna en la base de datos que se desea consultar, es decir, la ruta debe quedar algo asi:<br>
+**/vacunas/5df782fv1c6a8d4**
 
 ----------------------------------------------------------------------------------
 
