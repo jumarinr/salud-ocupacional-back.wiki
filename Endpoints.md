@@ -186,6 +186,23 @@ Acceder aquí permite almacenar una vacuna en la base de datos de forma permanen
 
 ----------------------------------------------------------------------------------
 
+**Metodo:** PUT<br>
+**Ruta:** /vacunas/:id
+
+**Descripción:**
+Acceder aquí permite actualizar la información de una vacuna que tenga la id enviada.
+
+**Recibe:**<br>
+{<br>
+    nombre:,<br>
+    descripcion:,<br> 
+    periodicidad:,<br>
+    cantidadAplicar:,<br>
+    prestadorServicio,<br>
+}<br>
+
+----------------------------------------------------------------------------------
+
 
 
 
