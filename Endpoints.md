@@ -203,6 +203,17 @@ Acceder aquí permite actualizar la información de una vacuna que tenga la id e
 
 ----------------------------------------------------------------------------------
 
+**Metodo:** DELETE<br>
+**Ruta:** /vacunas/:id
+
+**Descripción:**
+Acceder aquí permite eliminar la vacuna que tena la id enviada
+
+**Observacion:**
+La ruta debe contener la id unica de la vacuna en la base de datos que se desea eliminar, es decir, la ruta debe quedar algo asi:<br>
+**/vacunas/5df782fv1c6a8d4**
+
+----------------------------------------------------------------------------------
 
 
 
