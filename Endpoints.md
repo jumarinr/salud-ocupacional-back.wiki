@@ -166,6 +166,24 @@ La ruta debe contener la id unica del empleado en la base de datos al que se le 
 Adicional, **numAplicacion** hace referencia al numero de la aplicación (1,2,3,4,...). Se debe enviar tal cual esta en la tabla desarrollada en el front-end. La **fechaAplicacion** hace referencia a la nueva fecha de aplicación con la cual se desea editar la aplicacion #**numAplicacion**
 
 ----------------------------------------------------------------------------------
+
+**Metodo:** DELETE<br>
+**Ruta:** /empleados/:idEmpleado/vacunas/:idVacuna
+
+**Descripción:**
+Acceder aquí permite eliminar una aplicación de cierta vacuna realizada a un empleado.
+
+**Recibe:**<br>
+{<br>
+    numAplicacion:,<br>
+}<br>
+
+**Observacion:**
+La ruta debe contener la id unica del empleado en la base de datos al que se le desea eliminar la aplicación de una vacuna. Ademas de esto, tambien debe contener la id unica de la vacuna asociada con la aplicación, es decir, la ruta debe quedar algo asi:<br>
+**/empleados/5df782fv1c6a8d4/vacunas/7yt712fh5c2a8h7**<br><br>
+Adicional, **numAplicacion** hace referencia al numero de la aplicación (1,2,3,4,...). Se debe enviar tal cual esta en la tabla desarrollada en el front-end.
+
+----------------------------------------------------------------------------------
 # VACUNAS
 ----------------------------------------------------------------------------------
 **Metodo:** GET<br>
