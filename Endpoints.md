@@ -136,17 +136,19 @@ La ruta debe contener la id unica del empleado en la base de datos que se desea 
 
 ----------------------------------------------------------------------------------
 
-**Metodo:** DELETE<br>
-**Ruta:** /empleados/:id
+**Metodo:** POST<br>
+**Ruta:** /empleados/:idEmpleado/vacunas/:idVacuna
 
 **Descripción:**
-Acceder aquí permite eliminar un empleado en la base de datos de forma permanente.
+Acceder aquí permite aplicarle a un empleado una vacuna.
 
 **Observacion:**
-La ruta debe contener la id unica del empleado en la base de datos que se desea eliminar, es decir, la ruta debe quedar algo asi:<br>
-**/empleados/5df782fv1c6a8d4**
+La ruta debe contener la id unica del empleado en la base de datos al que se le desea aplicar la vacuna. Ademas de esto, tambien debe contener la id unica de la vacuna que se desea aplicar, es decir, la ruta debe quedar algo asi:<br>
+**/empleados/5df782fv1c6a8d4/vacunas/7yt712fh5c2a8h7**
 
 ----------------------------------------------------------------------------------
+
+
 # VACUNAS
 ----------------------------------------------------------------------------------
 **Metodo:** GET<br>
