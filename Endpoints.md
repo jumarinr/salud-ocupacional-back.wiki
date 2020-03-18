@@ -136,6 +136,18 @@ La ruta debe contener la id unica del empleado en la base de datos que se desea 
 
 ----------------------------------------------------------------------------------
 
+**Metodo:** GET<br>
+**Ruta:** /empleados/:idEmpleado/vacunas/:idVacuna
+
+**Descripción:**
+Acceder aquí permite obtener el detalle de vacunación de un empleado que contiene aplicaciones, cantidad aplicada y demas, asociado con una determinada vacuna.
+
+**Observacion:**
+La ruta debe contener la id única del empleado en la base de datos del cual se desea obtener un determinado detalle de vacunación. Ademas de esto, tambien debe contener la id unica de la vacuna asociada con el detalle de vacunación que se desea ver, es decir, la ruta debe quedar algo asi:<br>
+**/empleados/5df782fv1c6a8d4/vacunas/7yt712fh5c2a8h7**
+
+----------------------------------------------------------------------------------
+
 **Metodo:** POST<br>
 **Ruta:** /empleados/:idEmpleado/vacunas/:idVacuna
 
