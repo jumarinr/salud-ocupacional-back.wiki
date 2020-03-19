@@ -154,6 +154,11 @@ La ruta debe contener la id única del empleado en la base de datos del cual se 
 **Descripción:**
 Acceder aquí permite aplicarle una vacuna a un empleado.
 
+**Recibe:**<br>
+{<br>
+    fechaAplicacion:<br>
+}<br>
+
 **Observacion:**
 La ruta debe contener la id unica del empleado en la base de datos al que se le desea aplicar la vacuna. Ademas de esto, tambien debe contener la id unica de la vacuna que se desea aplicar, es decir, la ruta debe quedar algo asi:<br>
 **/empleados/5df782fv1c6a8d4/vacunas/7yt712fh5c2a8h7**
