@@ -235,6 +235,7 @@ Acceder aquí permite almacenar una vacuna en la base de datos de forma permanen
     descripcion:,<br> 
     periodicidad:,<br>
     cantidadAplicar:,<br>
+    precio:,<br>
     prestadorServicio,<br>
 }<br>
 
@@ -252,6 +253,7 @@ Acceder aquí permite actualizar la información de una vacuna que tenga la id e
     descripcion:,<br> 
     periodicidad:,<br>
     cantidadAplicar:,<br>
+    precio:,<br>
     prestadorServicio,<br>
 }<br>
 
