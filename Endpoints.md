@@ -283,12 +283,14 @@ Acceder aquí retorna toda la información que va en el informe de costos de vac
     fechaF:,<br> 
 }<br>
 
-**NOTA**: El formato con que se debe enviar cada fecha es como se muestra en el siguiente ejemplo: <br>
+**NOTA**: - El formato con que se debe enviar cada fecha es como se muestra en el siguiente ejemplo: <br>
 
-{
-	"fechaI": "2020-03-07T00:00:00.000+00:00",
-	"fechaF": "2020-03-09T00:00:00.000+00:00"
-}
+{<br>
+	"fechaI": "2020-03-07T00:00:00.000+00:00", <br>
+	"fechaF": "2020-03-09T00:00:00.000+00:00" <br>
+}<br>
+
+- Si se retorna un arreglo vacío ({"resultados"=[]}) es que no se encontró ninguna aplicación de alguna vacuna en el rango de fechas enviadas.
 
 ----------------------------------------------------------------------------------
 
