@@ -275,7 +275,7 @@ La ruta debe contener la id unica de la vacuna en la base de datos que se desea 
 **Ruta:** /vacunas/informe
 
 **Descripción:**
-Acceder aquí retorna toda la información que va en el informe de costos de vacunas (excepto el TOTAL, el cual es la suma de los respectivo subtotales retornados)
+Acceder aquí retorna toda la información que va en el informe de costos de vacunas filtrada por las fechas enviadas (excepto el **TOTAL**, el cual es la suma de los respectivo subtotales retornados)
 
 **Recibe:**<br>
 {<br>
@@ -283,7 +283,8 @@ Acceder aquí retorna toda la información que va en el informe de costos de vac
     fechaF:,<br> 
 }<br>
 
-**NOTA**: - El formato con que se debe enviar cada fecha es como se muestra en el siguiente ejemplo: <br>
+**NOTAS**:<br> 
+- El formato con que se debe enviar cada fecha es como se muestra en el siguiente ejemplo: <br>
 
 {<br>
 	"fechaI": "2020-03-07T00:00:00.000+00:00", <br>
